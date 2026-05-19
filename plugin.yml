@@ -1,0 +1,24 @@
+name: AFKAdvanced
+version: 1.0.0
+main: com.afkadvanced.AFKAdvanced
+api-version: '1.21'
+author: AFKAdvanced
+description: Plugin AFK com recompensas e zona de teleporte
+
+commands:
+  afkwand:
+    description: Receba a varinha de selecao da zona AFK
+    usage: /afkwand
+    permission: afkadvanced.admin
+  afkzone:
+    description: Gerencia a zona AFK
+    usage: /afkzone <set|info|reload|wand>
+    permission: afkadvanced.admin
+
+permissions:
+  afkadvanced.admin:
+    description: Permite usar comandos AFK
+    default: op
+  afkadvanced.bypass:
+    description: Nao fica AFK automaticamente
+    default: false

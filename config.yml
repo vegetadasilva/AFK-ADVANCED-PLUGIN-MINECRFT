@@ -1,0 +1,60 @@
+# ───────────────────────────────────
+# AFKAdvanced - Configuracao
+# ───────────────────────────────────
+# ATENCAO: Para evitar conflitos com EssentialsX:
+#   - No config.yml do EssentialsX, defina:
+#       auto-afk: -1
+#       auto-afk-timeout: -1
+#   - Em server.properties, defina:
+#       player-idle-timeout=0
+#
+# O plugin gerencia AFK, teleporte e recompensas automaticamente.
+
+# Tempo em segundos sem mexer para ser AFK
+afk-timeout: 30
+
+# Intervalo em segundos entre cada recompensa
+reward-interval: 10
+
+# Comando executado no console como recompensa
+# Use {player} para o nome do jogador
+reward-command: "ecoadmin dar {player} 10"
+
+# Teleportar de volta quando sair do AFK?
+teleport-back: true
+
+# ─── Zona AFK (definida pelo /afkzone set) ───
+zone:
+  world: "world"
+  pos1:
+    x: 0
+    y: 0
+    z: 0
+  pos2:
+    x: 0
+    y: 0
+    z: 0
+
+# ─── Mensagens ───
+messages:
+  no-permission: "&cVoce nao tem permissao para isto!"
+  you-are-now-afk: "&c&lVoce esta AFK! Movimente-se para sair."
+  welcome-back: "&a&lBem-vindo de volta!"
+  afk-title: "&c&lAFK"
+  afk-subtitle: "&7Movimente-se para sair do AFK"
+  reward-received: "&aVoce recebeu a recompensa AFK!"
+  afk-zone-set: "&aZona AFK definida com sucesso!"
+  afk-zone-info: "&eZona AFK: &7%world% &8| &eP1: &7%x1%, %y1%, %z1% &8| &eP2: &7%x2%, %y2%, %z2%"
+  no-zone-defined: "&cNenhuma zona AFK definida! Use /afkwand e depois /afkzone set"
+  wand-received: "&aVoce recebeu a varinha de selecao!"
+  pos1-set: "&aPosicao 1: &7%x%, %y%, %z%"
+  pos2-set: "&aPosicao 2: &7%x%, %y%, %z%"
+  plugin-reloaded: "&aPlugin recarregado com sucesso!"
+
+# ─── Item da Varinha ───
+wand:
+  material: GOLDEN_AXE
+  name: "&6&lVarinha AFK"
+  lore:
+    - "&7Clique esquerdo no bloco = &ePosicao 1"
+    - "&7Clique direito no bloco = &ePosicao 2"
