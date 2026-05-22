@@ -1,6 +1,6 @@
 # IdleGuard
 
-Plugin AFK completo para Paper 1.21.3+ com deteccao por task, zona via varinha, recompensas automaticas, particulas e sons.
+**Criado por ZHendersonZ** - Plugin AFK completo para Paper 1.21.3+ com deteccao por task, zona via varinha, recompensas automaticas, particulas e sons.
 
 ## Funcionalidades
 
