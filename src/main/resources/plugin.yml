@@ -1,0 +1,29 @@
+name: IdleGuard
+version: 1.0.0
+main: com.idleguard.IdleGuard
+api-version: '1.21'
+author: IdleGuard Team
+description: Plugin AFK completo com zona, deteccao por task e protecao
+
+commands:
+  afk:
+    description: Entra/sai do modo AFK
+    usage: /afk [toggle|list|reload] [player]
+    aliases: [afk]
+  afkwand:
+    description: Receba a varinha de selecao da zona AFK
+    usage: /afkwand
+  afkzone:
+    description: Gerencia a zona AFK
+    usage: /afkzone <set|info|reload>
+
+permissions:
+  idleguard.afk:
+    description: Permite usar /afk
+    default: true
+  idleguard.admin:
+    description: Permite comandos administrativos AFK
+    default: op
+  idleguard.bypass:
+    description: Nunca fica AFK automaticamente
+    default: false

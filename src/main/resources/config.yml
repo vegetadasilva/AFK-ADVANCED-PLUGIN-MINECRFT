@@ -1,0 +1,74 @@
+# ───────────────────────────────────
+# IdleGuard - Configuracao
+# ───────────────────────────────────
+
+# Tempo em segundos antes de entrar em AFK (padrao: 300)
+afk-timeout: 300
+
+# Cooldown em segundos entre sair e poder entrar em AFK novamente (padrao: 10)
+afk-cooldown: 10
+
+# Cooldown em segundos do comando /afk manual (padrao: 30)
+command-cooldown: 30
+
+# Modo de deteccao: MOTION, ROTATION, BOTH
+detection-mode: BOTH
+
+# Teleportar de volta para posicao original ao sair do AFK
+teleport-back: true
+
+# Intervalo do task de verificacao em ticks (20 ticks = 1 segundo, padrao: 10)
+check-interval-ticks: 10
+
+# ─── Recompensa AFK ───
+# Ativar recompensa periodica para players AFK?
+reward-enabled: true
+
+# Intervalo em segundos entre cada recompensa (padrao: 60)
+reward-interval: 60
+
+# Comando executado no console como recompensa
+# Use {player} para o nome do jogador
+reward-command: "ecoAdmin dar {player} 10"
+
+# Capturar automaticamente o world spawn como zona AFK padrao?
+auto-capture-spawn: true
+
+# ─── Zona AFK ───
+zone:
+  world: "world"
+  pos1:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  pos2:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+
+# ─── Mensagens ───
+messages:
+  afk-enabled: "&7Voce entrou em modo AFK."
+  afk-disabled: "&7Voce saiu do modo AFK."
+  cooldown: "&cAguarde {seconds} segundos para usar /afk novamente."
+  forced-afk: "&cVoce foi colocado em AFK por um administrador."
+  forced-unafk: "&cVoce foi removido do AFK por um administrador."
+  immune: "&cEste jogador esta imune (bypass)."
+  already-afk: "&cEste jogador ja esta em AFK."
+  not-afk: "&cEste jogador nao esta em AFK."
+  no-zone: "&cNenhuma zona AFK definida. Use &6/afkzone set&c."
+  zone-exists: "&cJa existe uma zona definida. Use &6/afkzone reload&c para recarregar."
+  zone-set: "&aZona AFK definida com sucesso!"
+  zone-cleared: "&eZona AFK removida!"
+  zone-info: "&6Zona AFK: &e{name} &6- &e{pos1} &6ate &e{pos2}"
+  player-not-found: "&cJogador nao encontrado."
+  no-permission: "&cVoce nao tem permissao para usar este comando."
+  afk-list-header: "&6Jogadores em AFK (&7{count}&6):"
+  afk-list-entry: "&7- &f{player}"
+  afk-list-empty: "&7Nenhum jogador em AFK no momento."
+  wand-given: "&aVoce recebeu a Varinha AFK!"
+  no-wand-permission: "&cVoce nao tem permissao para usar esta varinha."
+  pos1-set: "&aPosicao 1 definida: &e{x}, {y}, {z}"
+  pos2-set: "&aPosicao 2 definida: &e{x}, {y}, {z}"
+  reward-received: "&aVoce recebeu a recompensa AFK!"
+  reward-countdown: "&aRecompensa em {seconds}s"
