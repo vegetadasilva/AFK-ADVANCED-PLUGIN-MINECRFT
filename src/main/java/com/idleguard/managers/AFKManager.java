@@ -116,14 +116,6 @@ public class AFKManager {
 
                 Location last = afkPlayer.getLastLocation();
                 if (last != null && last.getWorld() != null) {
-                    if (checkMotion) {
-                        double dx = Math.abs(current.getX() - last.getX());
-                        double dy = Math.abs(current.getY() - last.getY());
-                        double dz = Math.abs(current.getZ() - last.getZ());
-                        if (dx > 0.05 || dy > 0.05 || dz > 0.05) {
-                            moved = true;
-                        }
-                    }
                     if (checkRotation && !moved) {
                         float dyaw = Math.abs(current.getYaw() - afkPlayer.getLastYaw());
                         float dpitch = Math.abs(current.getPitch() - afkPlayer.getLastPitch());
